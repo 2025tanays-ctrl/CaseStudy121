@@ -1,0 +1,15 @@
+# Test case format reference (the executable also includes built-in automated tests)
+# V E
+# u v  (repeat E times)
+# F
+# vertex_id status (repeat F times; 1=open, 0=closed)
+
+# Example: 5 vertices, 4 edges, two facilities (0 open, 4 open)
+5 4
+0 1
+1 2
+2 3
+3 4
+2
+0 1
+4 1
